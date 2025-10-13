@@ -1,0 +1,20 @@
+[] 5 de 10.
+[] hacer collages para random.
+[] agregar textos.
+[] corregir errores.
+[] entender el codigo.
+[] cambiar scroll.
+[] tarjeta de musica(en caso de alcanzar el tiempo).
+
+
+[.] 5 de 7
+[.] siempre comenzar con la primera foto de nosotros en gallery y random.
+[.] css de random.
+[.] el texto en telefonos debe mostrarse abajo.
+[.] acomodar imagenes seleccionadas de la galeria.
+[.] organizar el codigo por archivos.
+[.] aplicar el diseño a la pagina random.
+[.] documentar el codigo con comentarios.
+[.] collage index +18 (con lo que hay), entre 1am y 4am.
+[.] al cargar la pagina y al estar el modo oscuro encendido, debe quedarse la imagen que corresponde.
+[.] organizar html random.
